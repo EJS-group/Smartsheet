@@ -1,0 +1,26 @@
+[
+  {
+    "id": "admin-1",
+    "name": "Admin User",
+    "email": "admin@sheetsmart.io",
+    "passwordHash": "$2a$11$zhVRflTVEWqGUAoK4JAsDOhu9OqIS04y30bunjmGT6mybIMKw.FHG",
+    "role": "admin",
+    "createdAt": "2026-01-20T07:02:12.4103943Z"
+  },
+  {
+    "id": "user-1",
+    "name": "Regular User",
+    "email": "user@sheetsmart.io",
+    "passwordHash": "$2a$11$hTutqQ0E1alZtxseJB.x/O00/e2Db1GnakWmTBhAugSoWPrnO6tuC",
+    "role": "user",
+    "createdAt": "2026-01-20T07:02:12.6564562Z"
+  },
+  {
+    "id": "auditor-1",
+    "name": "Auditor User",
+    "email": "auditor@sheetsmart.io",
+    "passwordHash": "$2a$11$7ZLB/4QOSWQ9nylaFhOrbeThXBNuFXTTnaySxo4vJbWHjbHf0ihrW",
+    "role": "auditor",
+    "createdAt": "2026-01-20T07:02:12.9038829Z"
+  }
+]
